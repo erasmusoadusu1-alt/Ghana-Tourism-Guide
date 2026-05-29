@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587845056458",
+    "project_id": "tourism-guide-backend",
+    "storage_bucket": "tourism-guide-backend.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587845056458:android:4651e3d4588089051c8133",
+        "android_client_info": {
+          "package_name": "com.example.tourism_guid"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4rXtqRK9uzw8FpY4b9byVxy8xWR4bpCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,61 @@
+name: tourism_guid
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core Packages
+  google_generative_ai: ^0.4.0
+  flutter_dotenv: ^5.2.1 
+  cupertino_icons: ^1.0.8
+  
+  # Firebase Packages
+  firebase_core: ^3.15.2
+  cloud_firestore: ^5.6.12
+  firebase_auth: ^5.3.1
+  google_sign_in: ^6.2.1
+  firebase_storage: ^12.4.10
+  
+  # App Features & Utilities
+  location: ^7.0.0
+  provider: ^6.1.2
+  http: ^1.2.2
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  intl: ^0.19.0
+  url_launcher: ^6.3.1
+  get_it: ^7.6.0
+  shared_preferences: ^2.5.5
+  
+  # Map Packages
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  share_plus: ^13.1.0
+  firebase_messaging: ^15.2.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1 
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/home_header.png 
+    - assets/images/google-color-svgrepo-com.png
+    - assets/images/logo/
+
+# --- UPDATED ICON CONFIGURATION ---
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo/ghana_tourism_guide_logo.png"
+  min_sdk_android: 21
